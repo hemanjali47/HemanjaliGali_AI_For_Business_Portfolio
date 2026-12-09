@@ -21,13 +21,13 @@ Throughout this course, I used Generative AI tools such as ChatGPT and Google Ge
 
 ## Projects Completed in This Course<br>
 
-- Project 1 Machine Learning Review<br>
-- Project 2 Classification<br>
-- Project 3 Support Vector Machines<br>
-- Project 4 Decision Trees<br>
-- Project 5 Dimensionality Reduction<br>
-- Project 6 Artificial Neural Networks<br>
-- Project 7 Natural Language Processing<br>
+- Project 1 Chapter 1: Machine Learning Review<br>
+- Project 2 Chapter 3: Classification<br>
+- Project 3 Chapter 5: Support Vector Machines<br>
+- Project 4 Chapter 6: Decision Trees<br>
+- Project 5 Chapter 8: Dimensionality Reduction<br>
+- Project 6 Chapter 10: Artificial Neural Networks<br>
+- Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks<br>
 
